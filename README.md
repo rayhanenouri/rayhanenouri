@@ -19,21 +19,21 @@ Looking for a **4-6 month end-of-studies AI internship from January 2027** (Germ
 - **Tech:** Python, LangChain, CrewAI, Claude API
 
 ### [Aviation RAG](https://github.com/rayhanenouri/aviation-rag): assistant + MCP server for EASA technical documentation
-*08/2026 - 12/2026*
+*08/2026 - 12/2026 · [Guided demo](https://rayhanenouri.github.io/aviation-rag/)*
 
 - Compared dense, hybrid (BM25 + embeddings) and hybrid + Cross-Encoder reranking on 40 questions: Hit@5 from 70% to 95%, MRR from 0.51 to 0.69
 - Moved hybrid + reranking into the live pipeline: in-scope questions wrongly refused cut from 35% to 15% (46-case eval; 5 of 6 off-topic queries refused)
 - Exposed the retrieval as an MCP server (search and document tools, stdio/HTTP, protocol tests in CI)
-- **Tech:** Python, LangChain, ChromaDB, Sentence-Transformers, MCP, DeepEval, Groq, Gemini, GitHub Actions
+- **Tech:** Python, LangChain, ChromaDB, Sentence-Transformers, MCP, DeepEval, RAGAS, Groq, Docker, GitHub Actions
 
 *Idea came from searching AMM/CMM documentation during my internship at Tunisair Technics.*
 
 ### [TurboPHM](https://github.com/rayhanenouri/cmaps-predictive-maintenance): predictive maintenance for turbofan engines
-*07/2026 - 08/2026 · [Live demo](https://cmaps-predictive-maintenance.onrender.com/)*
+*07/2026 - 08/2026 · [Fleet report](https://rayhanenouri.github.io/cmaps-predictive-maintenance/) · [Dashboard](https://cmaps-predictive-maintenance.onrender.com/)*
 
-- XGBoost on NASA C-MAPSS (21 sensors, 20,631 samples): 77% of RUL predictions within ±20 cycles, RMSE 18.9
+- XGBoost on NASA C-MAPSS (21 sensors, 20,631 samples): 77% of RUL predictions within ±20 cycles, RMSE 18.9 (linear baseline 20.5)
 - Isolation Forest anomaly detection (62% recall, 73% precision), Streamlit dashboard prioritizing 100 engines
-- **Tech:** Python, scikit-learn, XGBoost, Streamlit, Render, pytest
+- **Tech:** Python, scikit-learn, XGBoost, Streamlit, pytest, GitHub Actions
 
 ---
 
