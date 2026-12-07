@@ -10,8 +10,8 @@ Looking for a **4-6 month end-of-studies AI internship from January 2027** (Germ
 
 ## Featured projects
 
-### [LeadEngine](https://github.com/rayhanenouri/abbk-leadengine): multi-agent system in production
-*07/2026 - 11/2026, internship at ABBK Physicsworks*
+### LeadEngine: multi-agent system in production
+*07/2026 - 11/2026, internship at ABBK Physicsworks (company code, private repository)*
 
 - 10-agent architecture: 1 coordinator, 1 LLM extractor (15 signals), 9 collector agents
 - 25+ automated leads/day, -85% time spent, 1,200+ leads/month processed
